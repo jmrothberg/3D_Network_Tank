@@ -1,0 +1,23 @@
+# 3D Network Tank Game Requirements
+# A multiplayer 3D tank battle game with networking capabilities
+
+# Core game framework
+pygame>=2.5.0
+
+# Networking and system utilities
+# Network scanning and discovery
+python-nmap>=0.7.1
+
+# Note: This project uses standard library modules for core networking:
+# - socket: TCP networking
+# - threading: Concurrent network operations
+# - pickle: Game state serialization
+# - subprocess: IP address detection
+# - ipaddress: IP manipulation
+# - re: IP parsing
+# - queue: Thread-safe communication
+# - time: Network timeouts
+# - random, math: Game logic
+
+# Optional: If you want to build standalone executables
+# pyinstaller>=6.0.0  # For creating .exe/.app bundles
